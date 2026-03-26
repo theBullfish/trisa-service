@@ -1,0 +1,14 @@
+[project]
+name = "trisa-service"
+version = "0.1.0"
+description = "TRISA Scoring Service — HTTP wrapper around Goya TPC"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.34.0",
+    "pydantic>=2.0",
+    "sse-starlette>=2.0",
+]
+
+[project.scripts]
+trisa-service = "trisa_service.main:run"

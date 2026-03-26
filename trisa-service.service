@@ -1,0 +1,17 @@
+[Unit]
+Description=TRISA Scoring Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/z13/trisa-service
+ExecStart=/home/z13/trisa-service/.venv/bin/uvicorn trisa_service.main:app --host 0.0.0.0 --port 8450
+Restart=always
+RestartSec=5
+Environment=TRISA_PORT=8450
+Environment=TRISA_DEVICE=/dev/accel/accel1
+Environment=TRISA_KERNEL=/home/z13/trisa-first/trisa_core.o
+
+[Install]
+WantedBy=multi-user.target
