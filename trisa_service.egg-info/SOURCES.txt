@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+trisa_service/__init__.py
+trisa_service/main.py
+trisa_service/models.py
+trisa_service/routes.py
+trisa_service/scorer.py
+trisa_service.egg-info/PKG-INFO
+trisa_service.egg-info/SOURCES.txt
+trisa_service.egg-info/dependency_links.txt
+trisa_service.egg-info/entry_points.txt
+trisa_service.egg-info/requires.txt
+trisa_service.egg-info/top_level.txt

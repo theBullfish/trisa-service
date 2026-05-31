@@ -12,7 +12,7 @@ log = logging.getLogger("trisa-service")
 
 ISNT_THRESHOLD = 78.5
 
-TRISA_DIR = "/home/z13/trisa-first"
+TRISA_DIR = os.environ.get("TRISA_DIR", "/home/z13/trisa-first")
 DEFAULT_DEVICE = "/dev/accel/accel1"
 DEFAULT_KERNEL = os.path.join(TRISA_DIR, "trisa_core.o")
 

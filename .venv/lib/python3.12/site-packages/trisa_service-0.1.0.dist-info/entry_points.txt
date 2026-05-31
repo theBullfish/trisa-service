@@ -1,0 +1,2 @@
+[console_scripts]
+trisa-service = trisa_service.main:run
